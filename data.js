@@ -1,48 +1,48 @@
-// Ng?n h?ng 720 c?u tr?c nghi?m Tin h?c v?n ph?ng c? b?n.
-// D? li?u ???c l?u local, kh?ng c?n Internet ho?c database.
-// M?t s? c?u c?ng ch? ?? xu?t hi?n ? nhi?u module ?? ???c th?m ng? c?nh module ?? kh?ng tr?ng n?i dung c?u h?i.
+// Ngân hàng 720 câu trắc nghiệm Tin học văn phòng cơ bản.
+// Dữ liệu được lưu local, không cần Internet hoặc database.
+// Một số câu cùng chủ đề xuất hiện ở nhiều module đã được thêm ngữ cảnh module để không trùng nội dung câu hỏi.
 (function () {
   const MODULES = [
   {
     "id": 1,
-    "name": "Hi?u bi?t v? CNTT c? b?n",
-    "shortName": "CNTT c? b?n",
-    "description": "Kh?i ni?m ph?n c?ng, ph?n m?m, d? li?u, m?ng v? an to?n th?ng tin.",
+    "name": "Hiểu biết về CNTT cơ bản",
+    "shortName": "CNTT cơ bản",
+    "description": "Khái niệm phần cứng, phần mềm, dữ liệu, mạng và an toàn thông tin.",
     "icon": "cpu"
   },
   {
     "id": 2,
-    "name": "S? d?ng m?y t?nh c? b?n",
-    "shortName": "M?y t?nh c? b?n",
-    "description": "Thao t?c h? ?i?u h?nh, th? m?c, t?p tin, thi?t b? v? thi?t l?p c? b?n.",
+    "name": "Sử dụng máy tính cơ bản",
+    "shortName": "Máy tính cơ bản",
+    "description": "Thao tác hệ điều hành, thư mục, tệp tin, thiết bị và thiết lập cơ bản.",
     "icon": "folder"
   },
   {
     "id": 3,
-    "name": "X? l? v?n b?n c? b?n",
+    "name": "Xử lý văn bản cơ bản",
     "shortName": "Word",
-    "description": "So?n th?o, ??nh d?ng, b?ng bi?u, in ?n v? qu?n l? t?i li?u v?n b?n.",
+    "description": "Soạn thảo, định dạng, bảng biểu, in ấn và quản lý tài liệu văn bản.",
     "icon": "fileText"
   },
   {
     "id": 4,
-    "name": "S? d?ng b?ng t?nh c? b?n",
+    "name": "Sử dụng bảng tính cơ bản",
     "shortName": "Excel",
-    "description": "? t?nh, c?ng th?c, h?m, s?p x?p, l?c d? li?u, bi?u ?? v? in b?ng t?nh.",
+    "description": "Ô tính, công thức, hàm, sắp xếp, lọc dữ liệu, biểu đồ và in bảng tính.",
     "icon": "table"
   },
   {
     "id": 5,
-    "name": "S? d?ng tr?nh chi?u c? b?n",
+    "name": "Sử dụng trình chiếu cơ bản",
     "shortName": "PowerPoint",
-    "description": "T?o slide, b? c?c, ch? ??, hi?u ?ng, tr?nh chi?u v? xu?t b?n b?i tr?nh b?y.",
+    "description": "Tạo slide, bố cục, chủ đề, hiệu ứng, trình chiếu và xuất bản bài trình bày.",
     "icon": "presentation"
   },
   {
     "id": 6,
-    "name": "S? d?ng Internet c? b?n",
+    "name": "Sử dụng Internet cơ bản",
     "shortName": "Internet",
-    "description": "Tr?nh duy?t, email, t?m ki?m, an to?n tr?c tuy?n v? d?ch v? Internet th?ng d?ng.",
+    "description": "Trình duyệt, email, tìm kiếm, an toàn trực tuyến và dịch vụ Internet thông dụng.",
     "icon": "globe"
   }
 ];
@@ -11569,6 +11569,7 @@
     "topic": "Mã độc từ Internet"
   }
 ];
+
 
   window.EXAM_CONFIG = {
     moduleQuestionCount: 20,
