@@ -402,7 +402,7 @@
       <main class="page">
         <section class="hero">
           <div class="hero-copy">
-            <p class="eyebrow">${icon("check", 18)} 6 module, 120 câu hỏi local</p>
+            <p class="eyebrow">${icon("check", 18)} 6 module, ${window.QUESTIONS.length} câu hỏi local</p>
             <h1>ÔN THI TIN HỌC VĂN PHÒNG CƠ BẢN</h1>
             <p>Website ôn thi trắc nghiệm Tin học văn phòng cơ bản theo 6 module, có chế độ chuyên đề, thi tổng hợp, luyện tập nhanh và lưu lịch sử làm bài trên máy.</p>
             <div class="hero-actions">
@@ -414,12 +414,12 @@
             <div class="summary-strip">
               <div class="stat-card"><strong>${window.QUESTIONS.length}</strong><span>Tổng số câu hỏi</span></div>
               <div class="stat-card"><strong>${window.MODULES.length}</strong><span>Số module</span></div>
-              <div class="stat-card"><strong>${window.EXAM_CONFIG.moduleQuestionCount}</strong><span>Mỗi module</span></div>
-              <div class="stat-card"><strong>${window.EXAM_CONFIG.finalQuestionCount}</strong><span>Câu thi tổng hợp</span></div>
+              <div class="stat-card"><strong>${Math.round(window.QUESTIONS.length / window.MODULES.length)}</strong><span>Câu mỗi module</span></div>
+              <div class="stat-card"><strong>${window.EXAM_CONFIG.moduleQuestionCount}</strong><span>Câu mỗi đề chuyên đề</span></div>
             </div>
             <div class="quick-panel">
               <h2>Đề tổng hợp ${window.EXAM_CONFIG.finalMinutes} phút</h2>
-              <p>25 câu ngẫu nhiên theo phân bổ đều từ 6 module, tự đảo câu hỏi và đáp án, tự nộp khi hết giờ.</p>
+              <p>${window.EXAM_CONFIG.finalQuestionCount} câu ngẫu nhiên theo phân bổ đều từ 6 module, tự đảo câu hỏi và đáp án, tự nộp khi hết giờ.</p>
               <button class="button warning" type="button" data-view="final">${icon("play")}Mở trang thi tổng hợp</button>
             </div>
           </aside>
@@ -429,7 +429,7 @@
           <div class="section-head">
             <div>
               <h2>Phần 1: Thi theo chuyên đề</h2>
-              <p>Chọn module để làm bài 20 câu trong 20 phút hoặc luyện tập không giới hạn thời gian.</p>
+              <p>Chọn module để làm bài ${window.EXAM_CONFIG.moduleQuestionCount} câu trong ${window.EXAM_CONFIG.moduleMinutes} phút hoặc luyện tập không giới hạn thời gian.</p>
             </div>
             <button class="button ghost" type="button" data-view="modules">${icon("arrowRight")}Xem tất cả module</button>
           </div>
@@ -453,7 +453,8 @@
         </div>
         <p>${escapeHtml(module.description)}</p>
         <div class="module-meta">
-          <span class="pill">${window.EXAM_CONFIG.moduleQuestionCount} câu</span>
+          <span class="pill">${getQuestionsByModule(module.id).length} câu ngân hàng</span>
+          <span class="pill">Đề ${window.EXAM_CONFIG.moduleQuestionCount} câu</span>
           <span class="pill">${window.EXAM_CONFIG.moduleMinutes} phút</span>
         </div>
         <div class="module-actions">
@@ -470,7 +471,7 @@
         <section class="page-title">
           <p class="eyebrow">${icon("layers", 18)} Phần 1</p>
           <h1>Thi theo chuyên đề</h1>
-          <p>Mỗi module có 20 câu, thời gian làm bài chuyên đề là ${window.EXAM_CONFIG.moduleMinutes} phút. Chế độ luyện tập sẽ hiện phản hồi ngay sau khi chọn đáp án.</p>
+          <p>Mỗi module có ${Math.round(window.QUESTIONS.length / window.MODULES.length)} câu trong ngân hàng; mỗi lượt chuyên đề lấy ${window.EXAM_CONFIG.moduleQuestionCount} câu, thời gian làm bài là ${window.EXAM_CONFIG.moduleMinutes} phút. Chế độ luyện tập sẽ hiện phản hồi ngay sau khi chọn đáp án.</p>
         </section>
         <section class="settings-panel">
           <div>
