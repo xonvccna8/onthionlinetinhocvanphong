@@ -412,10 +412,10 @@
           </div>
           <aside class="hero-panel">
             <div class="summary-strip">
-              <div class="stat-card"><strong>${window.QUESTIONS.length}</strong><span>Tổng số câu hỏi</span></div>
-              <div class="stat-card"><strong>${window.MODULES.length}</strong><span>Số module</span></div>
-              <div class="stat-card"><strong>${Math.round(window.QUESTIONS.length / window.MODULES.length)}</strong><span>Câu mỗi module</span></div>
-              <div class="stat-card"><strong>${window.EXAM_CONFIG.moduleQuestionCount}</strong><span>Câu mỗi đề chuyên đề</span></div>
+              <div class="stat-card"><span class="stat-icon">${icon("fileText", 18)}</span><strong>${window.QUESTIONS.length}</strong><span>Tổng số câu hỏi</span></div>
+              <div class="stat-card"><span class="stat-icon">${icon("layers", 18)}</span><strong>${window.MODULES.length}</strong><span>Số module</span></div>
+              <div class="stat-card"><span class="stat-icon">${icon("table", 18)}</span><strong>${Math.round(window.QUESTIONS.length / window.MODULES.length)}</strong><span>Câu mỗi module</span></div>
+              <div class="stat-card"><span class="stat-icon">${icon("clock", 18)}</span><strong>${window.EXAM_CONFIG.moduleQuestionCount}</strong><span>Câu mỗi đề chuyên đề</span></div>
             </div>
             <div class="quick-panel">
               <h2>Đề tổng hợp ${window.EXAM_CONFIG.finalMinutes} phút</h2>
